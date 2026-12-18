@@ -84,11 +84,8 @@ All calculated fields were created at the **Data Source** level so they can be r
 ## Screenshots
 
 <!-- Add screenshots of your dashboard to an `images/` folder and update the paths below -->
-### Page 1: HR Overview Dashboard
-![Page 1 Overview](images/page1_overview.png)
-
-### Page 2: Advanced Attrition Analysis
-![Page 2 Advanced](images/page2_advanced.png)
+HR Overview Dashboard
+![Page 1 Overview](IBM_HR_Attrition_Dashboard.png)
 
 ---
 
