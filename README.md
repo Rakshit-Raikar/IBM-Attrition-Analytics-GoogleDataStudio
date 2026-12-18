@@ -2,7 +2,7 @@
 
 An interactive, two-page Business Intelligence dashboard built in **Looker Studio (formerly Google Data Studio)** to analyze employee attrition patterns using the **IBM HR Analytics Dataset** (1,470 employees, 32 attributes).
 
-> **Live Dashboard:** [Add your Looker Studio Shareable Link Here]
+> **Live Dashboard:** https://datastudio.google.com/reporting/8bdbe5a5-4abc-43ba-8728-927b7402ba29/page/GOV2F
 
 ---
 
